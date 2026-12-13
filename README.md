@@ -2,7 +2,7 @@
 
 I build things for the moment someone uses them and something in them clicks. Music taught me that. Code lets me do it at scale.
 
-*   A.S. in Computer Science, SNHU 2026, with Honors. B.S. in progress, expected 2027.
+*   A.S. in Computer Science, SNHU 2026, with Honors. B.S. in progress, expected 2028.
     
 *   Ten years writing, producing, and mixing music, mostly solo, before the code took over.
     
